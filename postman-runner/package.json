@@ -1,0 +1,15 @@
+{
+  "name": "library-joins-postman-runner",
+  "version": "1.0.0",
+  "description": "Локальный HTTP-шлюз для выполнения SQL практики 6 (JOIN) из Postman",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node db-setup.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "pg": "^8.13.0"
+  }
+}
